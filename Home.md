@@ -1,8 +1,6 @@
 Introduction
 ============
 
-.. TODO This could need some more user-friendly language and less details about architecture.
-
 ActivityWatch is a bundle of software that tracks your computer activity.
 You are, by default, the sole owner of your data.
 
@@ -13,13 +11,11 @@ What is ActivityWatch?
 
 - A set of watchers that record relevant information about what you do and what happens on your computer (such as if you are AFK or not, or which window is currently active).
 - A way of storing data collected by the watchers.
-- A dataformat accommodating most logging needs due to its flexibility.
+- A data format accommodating most logging needs due to its flexibility.
 - An ecosystem of tools to help users extend the software to fit their needs.
 
 Reason for existence
 --------------------
-
-.. TODO We should add more of the reasons that we write about in the README
 
 There are plenty of companies offering services which collect Quantified Self data with goals
 ranging from increasing personal productivity to understanding the people that managers manage (organizational
