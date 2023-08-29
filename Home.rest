@@ -14,6 +14,16 @@ What is ActivityWatch?
 - A data format accommodating most logging needs due to its flexibility.
 - An ecosystem of tools to help users extend the software to fit their needs.
 
+What is Sundial Client?
+----------------------
+
+Sundial Client is the computer activity tracking software for enterprise users. Which is forked from ActivityWatch, based on ActivityWatch, it will have more features for enterprise users.
+
+- New client WebUI for enterprise users.
+- Muti users data collections and separation.
+- Client watchers management.
+- Data encryption and security improvement.
+
 Reason for existence
 --------------------
 
