@@ -33,7 +33,7 @@ Checking dependencies
 
 You need:
 
-- `Git <https://git-scm.com/downloads>`_
+- `Git <https://git-scm.com/downloads>`_ (on windows, make sure you add git bin folder to the environment variable PATH, otherwise aw-server and aw-server-rust cannot build on windows)
 - `Python 3.7 to 3.9 <https://www.python.org/downloads/>`_, check with :code:`python3 -V` (required to build the core components)
 - `Poetry <https://python-poetry.org/docs/#installation>`_, check with :code:`poetry -V` (can be installed like this: :code:`python3 -m pip install poetry`)
 - `Node 12 or higher <https://www.npmjs.com/get-npm>`_, check with :code:`node -v` and :code:`npm -v` (required to build the web UI)
