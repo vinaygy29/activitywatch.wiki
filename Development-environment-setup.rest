@@ -84,7 +84,7 @@ The watchers all use the published versions of :code:`aw-client`. If you want to
 Building and installing
 -----------------------
 
-Build and install everything into the virtualenv:
+Build and install everything into the virtualenv, go to each aw subfolder (e.g, aw-client) and run the following command:
 
 .. code-block:: sh
 
