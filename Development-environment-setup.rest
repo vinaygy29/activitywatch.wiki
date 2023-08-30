@@ -41,7 +41,7 @@ You need:
 
 **For Windows users:**
 
-- `gnuwin32 <http://gnuwin32.sourceforge.net/packages/make.htm>`_, to get the make command on Windows.
+- Install Linux sub system and `gnuwin32 <http://gnuwin32.sourceforge.net/packages/make.htm>`_, to get the make command on Windows.
 - (optional) `7 Zip <https://www.7-zip.org/>`_, for packaging the zip.
 - (optional) `InnoSetup 6 <https://chocolatey.org/packages/InnoSetup>`_, for packaging the installer, can be installed using `Chocolatey <https://chocolatey.org/docs/installation>`_.
 
