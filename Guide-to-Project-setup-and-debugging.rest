@@ -3,6 +3,8 @@ Project setup
 
 Here's the guide to setup local development environment for Sundial Client.
 
+.. contents::
+
 Technical stack
 ---------------
 - Python
