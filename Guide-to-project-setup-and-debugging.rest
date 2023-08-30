@@ -1,0 +1,92 @@
+Project setup
+======================
+
+Here's the guide to setup local development environment for ActivityWatch.
+
+Technical stack
+---------------
+- Python
+- Vue
+- Rust
+
+IDE
+---
+- Visual Studio
+
+Cloning the repository and submodules
+-------------------------------------
+
+Since the main ActivityWatch repository uses git submodules to manage its modules, you first need to clone the repo and then the submodules.
+
+You can do both in one step with:
+
+.. code-block:: sh
+
+   git clone --recursive https://github.com/vinaygy29/activitywatch.git
+
+Using a virtualenv
+------------------
+
+It is highly recommended to use a virtualenv in order to minimize problems and avoid polluting your system with ActivityWatch-specific Python packages. It also makes it easier to uninstall since all you have to do is remove the virtualenv folder.
+
+Open the command prompt from the project root folder and run the below command.
+
+.. code-block:: sh
+
+    python -m venv venv
+
+Now activate the virtualenv by running the below command
+
+.. code-block:: sh
+
+    venv\Scripts\activate
+
+Building and installing
+-----------------------
+
+Build and install everything into the virtualenv, go to each aw subfolder (e.g, aw-client) and run the following command:
+
+.. code-block:: sh
+
+    make build
+
+Importing the project into Visual Studio
+----------------------------------------
+
+To open the project inside Visual studio code, open the command prompt from the project root folder and run the below command 
+
+.. code-block:: sh
+
+    code .
+
+Set Python interpreter
+----------------------
+
+To run the python code we need to configure the python interpreter on visual studio code
+
+In the Visual studio code, go to View -> Command palette > type Python: Select Interpreter > select Python 3.9.7 ('venv':venv) .venv\Scripts\python.exe
+
+Please refer the below images
+
+![image](https://github.com/vinaygy29/activitywatch/assets/142473326/f776128c-da21-4a64-975c-349aaf17f371)
+
+![image](https://github.com/vinaygy29/activitywatch/assets/142473326/bc7bb137-9e23-421a-a3ac-4b9b3ef141e1)
+
+![image](https://github.com/vinaygy29/activitywatch/assets/142473326/367d0f28-09d2-490f-a5ed-d0a62f05e16d)
+ 
+
+Running
+-------
+
+AW-SERVER is the responsible for initializing and managing the activity data, so we need to run the AW-SERVER application before starting the other watchers.
+
+Open file __main__.py, in the top right corner there will be an toolbar to run the code, pls refer the below image 
+
+![image](https://github.com/vinaygy29/activitywatch/assets/142473326/15e83ca1-039c-4863-bc3b-37758488c876)
+
+There will be multiple option to choose, either you can run the code normally or in a debugging mode.
+
+
+Now aw-server should be running!
+Check out the web UI at http://localhost:5600/
+
