@@ -1,7 +1,7 @@
 Project setup
 ======================
 
-Here's the guide to setup local development environment for ActivityWatch.
+Here's the guide to setup local development environment for Sundial Client.
 
 Technical stack
 ---------------
@@ -89,4 +89,37 @@ There will be multiple option to choose, either you can run the code normally or
 
 Now aw-server should be running!
 Check out the web UI at http://localhost:5600/
+
+After AW-SERVER up and running, we can follow the same steps motioned above to start the other watchers
+
+Debugging
+---------
+
+One of the key features of Visual Studio Code is its great debugging support. VS Code's built-in debugger helps accelerate your edit, compile, and debug loop.
+
+- Debug actions
+ - Continue / Pause (F5) : 
+                           Continue: Resume normal program/script execution (up to the next breakpoint).
+
+                           Pause: Inspect code executing at the current line and debug line-by-line.
+ - Step Over (F10) : 
+                           Execute the next method as a single command without inspecting or following its component steps.
+ - Step Into (F11) :       
+                           Enter the next method to follow its execution line-by-line.
+ - Step Out (Shift+F11):       
+                           When inside a method or subroutine, return to the earlier execution context by completing remaining lines of the current 
+                           method as though it were a single command.
+ - Restart (Ctrl+Shift+F5):       
+                           Terminate the current program execution and start debugging again using the current run configuration.
+ - Stop (Shift+F5) :       
+                           Terminate the current program execution.
+
+- Breakpoints: Breakpoints can be toggled by clicking on the editor margin or using F9 on the current line
+ - Breakpoints in the editor margin are normally shown as red filled circles.
+ - Disabled breakpoints have a filled gray circle.
+ - When a debugging session starts, breakpoints that cannot be registered with the debugger change to a gray hollow circle. The same might happen if the 
+   source is edited while a debug session without live-edit support is running.
+
+![image](https://github.com/vinaygy29/activitywatch/assets/142473326/c0a56069-e76e-43ce-a6e6-655596109332)
+
 
